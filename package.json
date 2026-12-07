@@ -1,0 +1,25 @@
+{
+  "name": "opifex-readme-gen",
+  "version": "1.0.0",
+  "description": "OPİFEX README GEN - Mor temalı GitHub README, SVG terminal önizleme ve LICENSE oluşturucu CLI",
+  "main": "opifex_readme_gen.js",
+  "bin": {
+    "opifex-readme-gen": "./opifex_readme_gen.js"
+  },
+  "scripts": {
+    "start": "node opifex_readme_gen.js"
+  },
+  "keywords": [
+    "readme",
+    "generator",
+    "github",
+    "svg",
+    "cli",
+    "opifex",
+    "nodejs"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
